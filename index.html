@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="tictactoe.css" />
+  </head>
+  <body>
+    <div class="heading">
+      <h1>
+        <span class="green_text">Tic</span>
+        <span class="red_text">Tac</span>
+        <span class="green_text">Toe</span>
+      </h1>
+    </div>
+    <div class="game_board">
+      <button class="button0"><span class="red_text">X</span></button>
+      <button class="button1"><span class="green_text">O</span></button>
+      <button class="button2"><span class="red_text">X</span></button>
+      <button class="button3"><span class="green_text">O</span></button>
+      <button class="button4"><span class="red_text">X</span></button>
+      <button class="button5"><span class="green_text">O</span></button>
+      <button class="button6"><span class="red_text">X</span></button>
+      <button class="button7"><span class="green_text">O</span></button>
+      <button class="button8"><span class="red_text">X</span></button>
+    </div>
+    <div class="play">
+      <button class="play_button">Play Game</button>
+    </div>
+    <div class="player_form_container">
+      <form id="gameForm">
+        <label for="player1Name" class="primaryColor">Player 1 Name:</label>
+        <input type="text" id="player1Name" name="player1Name" required />
+
+        <label for="player2Name" class="secondaryColor">Player 2 Name:</label>
+        <input type="text" id="player2Name" name="player2Name" required />
+
+        <button type="button" class="start_game">Start Game</button>
+        <button type="button" class="reset_form">Reset</button>
+      </form>
+    </div>
+    <div class="score_board">
+      <label class="player1Lable primaryColor"></label>
+      <label class="player1Points secondaryColor"></label>
+      <label class="player2Lable primaryColor"></label>
+      <label class="player2Points secondaryColor"></label>
+    </div>
+    <div class="message_board">
+      <label class="message_label"></label>
+    </div>
+    <div class="continue_board">
+      <label class="continue_message">Next Round?</label>
+      <button type="button" class="continue primaryColor">Yes</button>
+      <button type="button" class="end_game secondaryColor">No</button>
+    </div>
+
+    <!-- defer used to delay the execution of javscript file until HTML Document has been fully parsed -->
+    <script src="tictactoe.js" defer></script>
+  </body>
+</html>
